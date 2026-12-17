@@ -61,5 +61,5 @@ if __name__ == "__main__":
     ).round(1)
     resultat = resultat[COLONNES_PERSONNES + [colonne_fortune]]
     sortie = DOSSIER / f"milliardaires_{args.pays}_{args.annee}.csv"
-    resultat.to_csv(sortie, index=False, sep=";", decimal=",", encoding="utf-8-sig")
+    resultat.to_csv(sortie, index=False, encoding="utf-8-sig")
     print(f"{len(resultat)} entrées exportées : {sortie}")

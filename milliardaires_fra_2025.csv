@@ -1,87 +1,87 @@
-﻿person;first_name;last_name;gender;birth_year;country;industry;company;source;title;fortune_milliards_usd_2025
-bernard_arnault;Bernard;Arnault;Male;1949;fra;Fashion & Retail;LVMH;LVMH;Chairman and CEO, LVMH Louis Vuitton Moet Hennessy;178,0
-francoise_bettencourt_meyers;Francoise;Bettencourt Meyers;Female;1953;fra;Fashion & Retail;L'Oreal;L'Oréal;;81,6
-gerard_wertheimer;Gerard;Wertheimer;Male;1951;fra;Fashion & Retail;Chanel;Chanel;;36,0
-alain_wertheimer;Alain;Wertheimer;Male;1949;fra;Fashion & Retail;Chanel;Chanel;;36,0
-emmanuel_besnier;Emmanuel;Besnier;Male;1971;fra;Food & Beverage;Lactalis;Cheese;;24,5
-francois_pinault;François;Pinault;Male;1937;fra;Fashion & Retail;Kering;Luxury goods;;21,7
-nicolas_puech;Nicolas;Puech;Male;1943;fra;Fashion & Retail;Hermes;Hermes;;13,0
-marie_helene_habert_dassault;Marie-Hélène;Habert-Dassault;Female;1965;fra;Diversified;Dassault Systèmes;Diversified;;10,6
-xavier_niel;Xavier;Niel;Male;1968;fra;Telecom;Iliad;Internet, telecom;;10,6
-thierry_dassault;Thierry;Dassault;Male;1957;fra;Diversified;Dassault Systèmes;Diversified;;10,6
-laurent_dassault;Laurent;Dassault;Male;1953;fra;Diversified;Dassault Systèmes;Diversified;;10,6
-vincent_bollore;Vincent;Bolloré;Male;1952;fra;Finance & Investments;Financiere De L'odet;Investments;;10,3
-carrie_perrodo;Carrie;Perrodo;Female;1951;fra;Energy;Perenco;Oil;;9,6
-jean_michel_besnier;Jean-Michel;Besnier;Male;1967;fra;Food & Beverage;Lactalis;Cheese;;8,6
-marie_besnier_beauvalot;Marie;Besnier Beauvalot;Female;1981;fra;Food & Beverage;Lactalis;Cheese;;8,6
-rodolphe_saade;Rodolphe;Saadé;Male;1970;fra;Logistics;CMA CGM;Shipping;Chairman and CEO, CMA CGM;7,8
-tanya_saade_zeenny;Tanya;Saadé Zeenny;Female;1968;fra;Logistics;CMA CGM;Shipping;;7,8
-jacques_saade_jr;Jacques;Saadé;Male;1972;fra;Logistics;CMA CGM;Shipping;;7,8
-alain_merieux;Alain;Merieux;Male;1938;fra;Healthcare;Bio Merieux;Pharmaceuticals;;7,3
-pierre_castel;Pierre;Castel;Male;1929;fra;Food and Beverage;Castel Freres;wine;;7,0
-patrick_drahi;Patrick;Drahi;Male;1964;fra;Telecom;Altice;Telecom;;6,2
-danielle_bellon;Danielle;Bellon;Female;1940;fra;Service;;Food services;;4,9
-eric_duval;;;Male;1960;fra;Real Estate;Groupe Duval;;;4,8
-michel_leclercq;Michel;Leclercq;Male;1939;fra;Fashion & Retail;Decathlon;Sporting goods;;4,6
-marc_ladreit_de_lacharriere;Marc;Ladreit de Lacharriere;Male;1941;fra;Finance & Investments;Fimalac;Finance;;4,3
-charles_edelstenne;Charles;Edelstenne;Male;1938;fra;Manufacturing;Dassault Systèmes;Aviation;;4,0
-mohed_altrad;Mohed;Altrad;Male;1948;fra;Construction & Engineering;Groupe Altrad;Scaffolding, cement mixers;;3,3
-paul_georges_despature;;;Male;1946;fra;Consumer Goods;Somfy;;;3,2
-henri_beaufour;Henri;Beaufour;Male;1965;fra;Healthcare;Ipsen;Pharmaceuticals;;2,9
-anne_beaufour;Anne;Beaufour;Female;1964;fra;Healthcare;Ipsen;Pharmaceuticals;;2,9
-helena_dassault;Helena;Dassault;Female;1990;fra;Diversified;Dassault Systémes;Inherited;;2,8
-olivier_pomel;Olivier;Pomel;Male;1977;fra;Technology;Datadog;Cloud computing;Cofounder, Datadog;2,8
-martin_bouygues;Martin;Bouygues;Male;1952;fra;Construction & Engineering;Bouygues;Construction, media;;2,8
-remi_dassault;Remi;Dassault;Male;2001;fra;Diversified;Dassault Systémes;Inherited;;2,8
-christian_latouche;Christian;Latouche;Male;1940;fra;Finance & Investments;Fiducial;Accounting services;;2,8
-natacha_nikolajevic;Natacha;Nikolajevic;Female;1967;fra;Diversified;Dassault Systémes;Inherited;;2,7
-olivier_bouygues;Olivier;Bouygues;Male;1951;fra;Construction & Engineering;Bouygues;Construction, media;;2,7
-gilles_martin;Gilles;Martin;Male;1964;fra;Healthcare;Eurofins Scientific;Laboratory services;;2,6
-patrice_pichet;;;Male;1960;fra;Real Estate;Groupe Pichet;;;2,5
-bernard_fraisse;Bernard;Fraisse;Male;1957;fra;Healthcare;Fareva;Pharmaceuticals;;2,5
-bris_rocher;Bris;Rocher;Male;1979;fra;Fashion & Retail;Groupe Rocher;cosmetics;;2,4
-daniel_rocher;Daniel;Rocher;Male;1954;fra;Fashion & Retail;;cosmetics;;2,4
-gerard_deprez;;;Male;1955;fra;Construction & Engineering;Loxam;;;2,4
-jean_pierre_cayard;Jean-Pierre;Cayard;Male;1943;fra;Food & Beverage;La Martiniquaise;Spirits;;2,4
-francois_feuillet;Francois;Feuillet;Male;1949;fra;Automotive;Trigano;Motorhomes, RVs;;2,2
-antoine_fievet;;;Male;;fra;Food & Beverages;Bel Group;;;2,1
-elisabeth_badinter;Elisabeth;Badinter;Female;1946;fra;Media;Publicis Groupe;advertising;;2,1
-isabelle_d_ornano;;;Female;1938;fra;Consumer Goods;Sisley;;;1,9
-alain_taravella;Alain;Taravella;Male;1948;fra;Real Estate;Altarea Cogedim;Real estate development;;1,9
-louis_le_duff;Louis;Le Duff;Male;1947;fra;Food & Beverage;Groupe Le Duff;Bakeries;;1,9
-norbert_dentressangle;Norbert;Dentressangle;Male;1954;fra;Logistics;XPO Logistics;Transport, logistics;;1,7
-jacques_veyrat;;;Male;1963;fra;Investments;Impala;;;1,7
-stephane_courbit;Stephane;Courbit;Male;1965;fra;Media & Entertainment;;Entertainment;;1,7
-philippe_ginestet;Philippe;Ginestet;Male;1954;fra;Fashion & Retail;GiFi;Retail stores;;1,7
-olivier_pelat;;;Male;1959;fra;Real Estate;Europequipements;;;1,6
-daniel_roullier;Daniel;Roullier;Male;1939;fra;Food and Beverage;Groupe Roullier;animal feed;;1,6
-stephane_bancel;Stéphane;Bancel;Male;1972;fra;Healthcare;Moderna;Biotech, vaccines;;1,5
-olivier_courtin_clarins;Christian & Olivier;Courtin-Clarins;Male;1956;fra;Fashion and Retail;Clarins;Clarins;;1,5
-christian_courtin_clarins;;;Male;;fra;Consumer Goods;Clarins;;;1,5
-eric_hemar;Eric;Hémar;Male;1963;fra;Logistics;;Logistics;;1,5
-francis_holder;Francis;Holder;Male;1943;fra;Food & Beverage;Groupe Holder;bakeries;;1,5
-sadri_fegaier;;;Male;1980;fra;Financial Services;SFAM;;;1,5
-gonzalve_bich;;;Male;1979;fra;Retail;BIC;;;1,4
-serge_varsano;;;Male;1956;fra;Trading;Sucden;;;1,3
-jacques_merceron_vicat;Jacques;Merceron-Vicat;Male;1940;fra;Construction & Engineering;Vicat;cement;;1,2
-christian_louboutin;Christian;Louboutin;Male;1963;fra;Fashion & Retail;Christian Louboutin;Shoes;;1,2
-martin_michaeli;;;Male;1937;fra;Consumer Goods;Mephisto;;;1,2
-lionel_messi;;;Male;1988;fra;Media & Entertainment;Footballer;;;1,2
-jean_claude_marian;;;Male;;fra;Healthcare;Orpea;;;1,2
-bernard_charles;Bernard;Charles;Male;1957;fra;Diversified;Dassault Systèmes;Software, consulting;;1,1
-yves_loic_martin;Yves-Loic;Martin;Male;1966;fra;Healthcare;Eurofins Scientific;Laboratory services;;1,1
-philippe_benacin;Philippe;Benacin;Male;1959;fra;Fashion & Retail;;Fragrances;;1,1
-lionel_viret;;;Male;1971;fra;Healthcare;Stago;;;1,1
-octave_klaba;;;Male;1975;fra;Software & Services;OVH;;;1,1
-edouard_carmignac;Edouard;Carmignac;Male;1948;fra;Finance & Investments;Carmignac Gestion;Asset management;;1,0
-astrid_bellon;;;Female;1971;fra;Food & Beverages;Sodexo;;;1,0
-jean_sebastien_decaux;;;Male;;fra;Media & Entertainment;JC Decaux;;;1,0
-francois_xavier_bellon;;;Male;1965;fra;Food & Beverages;Sodexo;;;1,0
-laurent_fayat;;;Male;1968;fra;Construction & Engineering;Fayat Group;;;1,0
-laurent_junique;Laurent;Junique;Male;1968;fra;Technology;TDCX;Call centers;;1,0
-jean_madar;Jean;Madar;Male;1959;fra;Fashion & Retail;;Fragrances;;1,0
-jean_charles_decaux;;;Male;;fra;Media & Entertainment;JC Decaux;;;1,0
-jean_francois_decaux;;;Male;;fra;Media & Entertainment;JC Decaux;;;1,0
-jean_claude_fayat;;;Male;1959;fra;Construction & Engineering;Fayat Group;;;1,0
-nathalie_bellon_szabo;;;Female;1964;fra;Food & Beverages;Sodexo;;;1,0
-sophie_bellon;;;Female;1961;fra;Food & Beverages;Sodexo;;;1,0
+﻿person,first_name,last_name,gender,birth_year,country,industry,company,source,title,fortune_milliards_usd_2025
+bernard_arnault,Bernard,Arnault,Male,1949,fra,Fashion & Retail,LVMH,LVMH,"Chairman and CEO, LVMH Louis Vuitton Moet Hennessy",178.0
+francoise_bettencourt_meyers,Francoise,Bettencourt Meyers,Female,1953,fra,Fashion & Retail,L'Oreal,L'Oréal,,81.6
+gerard_wertheimer,Gerard,Wertheimer,Male,1951,fra,Fashion & Retail,Chanel,Chanel,,36.0
+alain_wertheimer,Alain,Wertheimer,Male,1949,fra,Fashion & Retail,Chanel,Chanel,,36.0
+emmanuel_besnier,Emmanuel,Besnier,Male,1971,fra,Food & Beverage,Lactalis,Cheese,,24.5
+francois_pinault,François,Pinault,Male,1937,fra,Fashion & Retail,Kering,Luxury goods,,21.7
+nicolas_puech,Nicolas,Puech,Male,1943,fra,Fashion & Retail,Hermes,Hermes,,13.0
+marie_helene_habert_dassault,Marie-Hélène,Habert-Dassault,Female,1965,fra,Diversified,Dassault Systèmes,Diversified,,10.6
+xavier_niel,Xavier,Niel,Male,1968,fra,Telecom,Iliad,"Internet, telecom",,10.6
+thierry_dassault,Thierry,Dassault,Male,1957,fra,Diversified,Dassault Systèmes,Diversified,,10.6
+laurent_dassault,Laurent,Dassault,Male,1953,fra,Diversified,Dassault Systèmes,Diversified,,10.6
+vincent_bollore,Vincent,Bolloré,Male,1952,fra,Finance & Investments,Financiere De L'odet,Investments,,10.3
+carrie_perrodo,Carrie,Perrodo,Female,1951,fra,Energy,Perenco,Oil,,9.6
+jean_michel_besnier,Jean-Michel,Besnier,Male,1967,fra,Food & Beverage,Lactalis,Cheese,,8.6
+marie_besnier_beauvalot,Marie,Besnier Beauvalot,Female,1981,fra,Food & Beverage,Lactalis,Cheese,,8.6
+rodolphe_saade,Rodolphe,Saadé,Male,1970,fra,Logistics,CMA CGM,Shipping,"Chairman and CEO, CMA CGM",7.8
+tanya_saade_zeenny,Tanya,Saadé Zeenny,Female,1968,fra,Logistics,CMA CGM,Shipping,,7.8
+jacques_saade_jr,Jacques,Saadé,Male,1972,fra,Logistics,CMA CGM,Shipping,,7.8
+alain_merieux,Alain,Merieux,Male,1938,fra,Healthcare,Bio Merieux,Pharmaceuticals,,7.3
+pierre_castel,Pierre,Castel,Male,1929,fra,Food and Beverage,Castel Freres,wine,,7.0
+patrick_drahi,Patrick,Drahi,Male,1964,fra,Telecom,Altice,Telecom,,6.2
+danielle_bellon,Danielle,Bellon,Female,1940,fra,Service,,Food services,,4.9
+eric_duval,,,Male,1960,fra,Real Estate,Groupe Duval,,,4.8
+michel_leclercq,Michel,Leclercq,Male,1939,fra,Fashion & Retail,Decathlon,Sporting goods,,4.6
+marc_ladreit_de_lacharriere,Marc,Ladreit de Lacharriere,Male,1941,fra,Finance & Investments,Fimalac,Finance,,4.3
+charles_edelstenne,Charles,Edelstenne,Male,1938,fra,Manufacturing,Dassault Systèmes,Aviation,,4.0
+mohed_altrad,Mohed,Altrad,Male,1948,fra,Construction & Engineering,Groupe Altrad,"Scaffolding, cement mixers",,3.3
+paul_georges_despature,,,Male,1946,fra,Consumer Goods,Somfy,,,3.2
+henri_beaufour,Henri,Beaufour,Male,1965,fra,Healthcare,Ipsen,Pharmaceuticals,,2.9
+anne_beaufour,Anne,Beaufour,Female,1964,fra,Healthcare,Ipsen,Pharmaceuticals,,2.9
+helena_dassault,Helena,Dassault,Female,1990,fra,Diversified,Dassault Systémes,Inherited,,2.8
+olivier_pomel,Olivier,Pomel,Male,1977,fra,Technology,Datadog,Cloud computing,"Cofounder, Datadog",2.8
+martin_bouygues,Martin,Bouygues,Male,1952,fra,Construction & Engineering,Bouygues,"Construction, media",,2.8
+remi_dassault,Remi,Dassault,Male,2001,fra,Diversified,Dassault Systémes,Inherited,,2.8
+christian_latouche,Christian,Latouche,Male,1940,fra,Finance & Investments,Fiducial,Accounting services,,2.8
+natacha_nikolajevic,Natacha,Nikolajevic,Female,1967,fra,Diversified,Dassault Systémes,Inherited,,2.7
+olivier_bouygues,Olivier,Bouygues,Male,1951,fra,Construction & Engineering,Bouygues,"Construction, media",,2.7
+gilles_martin,Gilles,Martin,Male,1964,fra,Healthcare,Eurofins Scientific,Laboratory services,,2.6
+patrice_pichet,,,Male,1960,fra,Real Estate,Groupe Pichet,,,2.5
+bernard_fraisse,Bernard,Fraisse,Male,1957,fra,Healthcare,Fareva,Pharmaceuticals,,2.5
+bris_rocher,Bris,Rocher,Male,1979,fra,Fashion & Retail,Groupe Rocher,cosmetics,,2.4
+daniel_rocher,Daniel,Rocher,Male,1954,fra,Fashion & Retail,,cosmetics,,2.4
+gerard_deprez,,,Male,1955,fra,Construction & Engineering,Loxam,,,2.4
+jean_pierre_cayard,Jean-Pierre,Cayard,Male,1943,fra,Food & Beverage,La Martiniquaise,Spirits,,2.4
+francois_feuillet,Francois,Feuillet,Male,1949,fra,Automotive,Trigano,"Motorhomes, RVs",,2.2
+antoine_fievet,,,Male,,fra,Food & Beverages,Bel Group,,,2.1
+elisabeth_badinter,Elisabeth,Badinter,Female,1946,fra,Media,Publicis Groupe,advertising,,2.1
+isabelle_d_ornano,,,Female,1938,fra,Consumer Goods,Sisley,,,1.9
+alain_taravella,Alain,Taravella,Male,1948,fra,Real Estate,Altarea Cogedim,Real estate development,,1.9
+louis_le_duff,Louis,Le Duff,Male,1947,fra,Food & Beverage,Groupe Le Duff,Bakeries,,1.9
+norbert_dentressangle,Norbert,Dentressangle,Male,1954,fra,Logistics,XPO Logistics,"Transport, logistics",,1.7
+jacques_veyrat,,,Male,1963,fra,Investments,Impala,,,1.7
+stephane_courbit,Stephane,Courbit,Male,1965,fra,Media & Entertainment,,Entertainment,,1.7
+philippe_ginestet,Philippe,Ginestet,Male,1954,fra,Fashion & Retail,GiFi,Retail stores,,1.7
+olivier_pelat,,,Male,1959,fra,Real Estate,Europequipements,,,1.6
+daniel_roullier,Daniel,Roullier,Male,1939,fra,Food and Beverage,Groupe Roullier,animal feed,,1.6
+stephane_bancel,Stéphane,Bancel,Male,1972,fra,Healthcare,Moderna,"Biotech, vaccines",,1.5
+olivier_courtin_clarins,Christian & Olivier,Courtin-Clarins,Male,1956,fra,Fashion and Retail,Clarins,Clarins,,1.5
+christian_courtin_clarins,,,Male,,fra,Consumer Goods,Clarins,,,1.5
+eric_hemar,Eric,Hémar,Male,1963,fra,Logistics,,Logistics,,1.5
+francis_holder,Francis,Holder,Male,1943,fra,Food & Beverage,Groupe Holder,bakeries,,1.5
+sadri_fegaier,,,Male,1980,fra,Financial Services,SFAM,,,1.5
+gonzalve_bich,,,Male,1979,fra,Retail,BIC,,,1.4
+serge_varsano,,,Male,1956,fra,Trading,Sucden,,,1.3
+jacques_merceron_vicat,Jacques,Merceron-Vicat,Male,1940,fra,Construction & Engineering,Vicat,cement,,1.2
+christian_louboutin,Christian,Louboutin,Male,1963,fra,Fashion & Retail,Christian Louboutin,Shoes,,1.2
+martin_michaeli,,,Male,1937,fra,Consumer Goods,Mephisto,,,1.2
+lionel_messi,,,Male,1988,fra,Media & Entertainment,Footballer,,,1.2
+jean_claude_marian,,,Male,,fra,Healthcare,Orpea,,,1.2
+bernard_charles,Bernard,Charles,Male,1957,fra,Diversified,Dassault Systèmes,"Software, consulting",,1.1
+yves_loic_martin,Yves-Loic,Martin,Male,1966,fra,Healthcare,Eurofins Scientific,Laboratory services,,1.1
+philippe_benacin,Philippe,Benacin,Male,1959,fra,Fashion & Retail,,Fragrances,,1.1
+lionel_viret,,,Male,1971,fra,Healthcare,Stago,,,1.1
+octave_klaba,,,Male,1975,fra,Software & Services,OVH,,,1.1
+edouard_carmignac,Edouard,Carmignac,Male,1948,fra,Finance & Investments,Carmignac Gestion,Asset management,,1.0
+astrid_bellon,,,Female,1971,fra,Food & Beverages,Sodexo,,,1.0
+jean_sebastien_decaux,,,Male,,fra,Media & Entertainment,JC Decaux,,,1.0
+francois_xavier_bellon,,,Male,1965,fra,Food & Beverages,Sodexo,,,1.0
+laurent_fayat,,,Male,1968,fra,Construction & Engineering,Fayat Group,,,1.0
+laurent_junique,Laurent,Junique,Male,1968,fra,Technology,TDCX,Call centers,,1.0
+jean_madar,Jean,Madar,Male,1959,fra,Fashion & Retail,,Fragrances,,1.0
+jean_charles_decaux,,,Male,,fra,Media & Entertainment,JC Decaux,,,1.0
+jean_francois_decaux,,,Male,,fra,Media & Entertainment,JC Decaux,,,1.0
+jean_claude_fayat,,,Male,1959,fra,Construction & Engineering,Fayat Group,,,1.0
+nathalie_bellon_szabo,,,Female,1964,fra,Food & Beverages,Sodexo,,,1.0
+sophie_bellon,,,Female,1961,fra,Food & Beverages,Sodexo,,,1.0

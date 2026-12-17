@@ -76,8 +76,11 @@ des suffixes tels que « Jr. ». Les prénoms composés et les prénoms multiple
 entrée collective sont conservés. Si le nom de famille manque ou ne correspond
 pas au nom complet, le prénom reste vide. `name` et `chinese_name` ne sont pas exportés.
 
-Le CSV utilise un séparateur `;`, une virgule décimale et l'encodage UTF-8 avec BOM,
-pour faciliter son ouverture dans Excel en configuration française.
+Le CSV utilise une virgule comme séparateur, un point décimal et l'encodage UTF-8
+avec BOM, pour permettre son affichage en tableau sur GitHub. Les champs contenant
+des virgules sont automatiquement entourés de guillemets. Dans Excel en
+configuration française, utiliser l'import de données CSV et sélectionner la
+virgule comme séparateur si les colonnes ne sont pas reconnues automatiquement.
 
 ## Données et calcul des fortunes
 
