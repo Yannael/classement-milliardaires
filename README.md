@@ -1,4 +1,4 @@
-# Classement de milliardaires par pays et année
+# CSV de milliardaires par pays et année — Gapminder
 
 Générer un CSV des personnes ou familles rattachées à un pays pour une année
 choisie, à partir du dataset Gapminder. Le script `extraire_csv_milliardaires.py`
@@ -23,9 +23,6 @@ Cloner ensuite le [dépôt Gapminder d'origine](https://github.com/open-numbers/
 git clone https://github.com/open-numbers/ddf--gapminder--billionaires.git
 ```
 
-Si ce sous-dossier existe déjà, cette étape est inutile. Le script lit les données
-locales : une connexion Internet est nécessaire pour l'installation et le clonage,
-puis les extractions peuvent être exécutées hors ligne.
 
 ## Générer un CSV
 
@@ -44,16 +41,11 @@ milliardaires_fra_2025.csv
 milliardaires_bel_2025.csv
 ```
 
-Le nom suit le format `milliardaires_<pays>_<annee>.csv`. Une nouvelle exécution
-remplace le fichier de même nom. Toutes les entrées ayant une fortune renseignée
-pour le pays et l'année sont conservées, sans limite de nombre.
+Le nom suit le format `milliardaires_<pays>_<annee>.csv`. 
 
-La copie locale vérifiée fournit **86 entrées françaises** et **13 entrées belges**
-pour 2025. Elle ne contient pas d'observations DDF finales pour 2026 : demander
-cette année produit une erreur, sans générer de nouveau fichier. La présence de
-CSV bruts de 2026 dans le dépôt ne signifie pas que le dataset final a été actualisé.
-Un pays inconnu, une sélection sans fortune ou un coefficient de conversion
-manquant provoque également une erreur ; aucune valeur d'une autre année n'est reportée.
+La copie locale vérifiée fournit 86 entrées françaises et 13 entrées belges
+pour 2025. 
+
 
 ## Colonnes exportées
 
@@ -67,20 +59,17 @@ manquant provoque également une erreur ; aucune valeur d'une autre année n'est
 | `country` | Code pays attribué par Gapminder |
 | `industry` | Secteur d'activité |
 | `company` | Entreprise |
-| `wealth_source` | Origine de la fortune (champ `source` de Gapminder), et non fournisseur Forbes/Hurun |
+| `source` | Origine de la fortune, et non fournisseur Forbes/Hurun |
 | `title` | Fonction ou titre renseigné |
 | `fortune_milliards_usd_<annee>` | Fortune estimée en milliards USD courants de l'année choisie |
 
 `first_name` est déduit en retirant `last_name` à la fin de `name`, en tenant compte
 des suffixes tels que « Jr. ». Les prénoms composés et les prénoms multiples d'une
 entrée collective sont conservés. Si le nom de famille manque ou ne correspond
-pas au nom complet, le prénom reste vide. `name` et `chinese_name` ne sont pas exportés.
+pas au nom complet, le prénom reste vide. 
 
-Le CSV utilise une virgule comme séparateur, un point décimal et l'encodage UTF-8
-avec BOM, pour permettre son affichage en tableau sur GitHub. Les champs contenant
-des virgules sont automatiquement entourés de guillemets. Dans Excel en
-configuration française, utiliser l'import de données CSV et sélectionner la
-virgule comme séparateur si les colonnes ne sont pas reconnues automatiquement.
+Le CSV utilise un séparateur `;`, une virgule décimale et l'encodage UTF-8 avec BOM,
+pour faciliter son ouverture dans Excel en configuration française.
 
 ## Données et calcul des fortunes
 
@@ -102,28 +91,7 @@ Pour estimer la fortune en milliards de dollars courants de l'année demandée :
 fortune = worth / 1000 / coefficient_de_l_annee
 ```
 
-Le coefficient de 2025 vaut `0,8782862945867413`. L'inversion de cet ajustement est
-approximative, car Gapminder tronque les montants aux millions USD 2021. L'export
-arrondit ensuite au **dixième de milliard de dollars**. Le tri est effectué avant
-cet arrondi. Les montants ne sont pas convertis en euros.
-
-Les observations sont celles de l'année sélectionnée, sans moyenne entre années.
-Les informations du fichier des personnes ne sont toutefois pas historisées : une
-entreprise ou un titre peut correspondre à une mise à jour plus récente. Le pays
-est celui attribué par Gapminder ; il ne constitue pas une vérification indépendante
-de nationalité ou de résidence. Les groupes et familles sont conservés tels quels,
-sans additionner les fortunes de leurs membres.
-
-Les deux CSV 2025 inclus dans ce dépôt ont été générés depuis le dataset final
-Gapminder du commit `23e1da4141d07d21ae24565d2d992a6e8eabd087`.
-Pour reproduire ces exports, après le clonage des données :
-
-```bash
-git -C ddf--gapminder--billionaires checkout 23e1da4141d07d21ae24565d2d992a6e8eabd087
-```
-
-Conserver cette version pour reproduire les résultats ; une autre version peut
-modifier les données et le nombre d’entrées.
+Le coefficient de 2025 vaut `0,8782862945867413`.
 
 ## Licence des données et attribution
 
@@ -136,7 +104,10 @@ licence au code de ce projet.
 La [licence CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.fr) autorise
 le partage et l'adaptation, y compris commercialement, sous réserve notamment de
 créditer la source, de fournir un lien vers la licence et d'indiquer les modifications.
-Pour accompagner un CSV, utiliser par exemple :
+
+Pour citer les CSV générés par ce dépôt, utiliser :
+
+- Version longue : 
 
 > Données issues du dataset Gapminder Billionaires, d'après Forbes et Hurun —
 > [dépôt d'origine](https://github.com/open-numbers/ddf--gapminder--billionaires),
@@ -144,9 +115,6 @@ Pour accompagner un CSV, utiliser par exemple :
 > Modifications : sélection par pays et année, inférence des prénoms et conversion
 > estimative en milliards de dollars courants, arrondie au dixième.
 
-La déclaration de licence du dataset final ne confirme pas explicitement que
-**tous les fichiers bruts ou intermédiaires** présents sous `etl/` sont couverts,
-notamment les CSV sources Forbes et Hurun. Leur présence dans le dépôt ne suffit
-pas à établir cette couverture. Gapminder invite aussi à vérifier les conditions
-applicables auprès des fournisseurs de données dans sa
-[FAQ](https://www.gapminder.org/about/about-gapminder/faq/).
+- Version courte:
+
+> Classement des milliardaires, [Gapminder Open Numbers](https://github.com/open-numbers/ddf--gapminder--billionaires), 2025, CC BY 4.0.
