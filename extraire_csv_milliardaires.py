@@ -59,7 +59,9 @@ if __name__ == "__main__":
     resultat[colonne_fortune] = (
         resultat["worth"] / 1000 / coefficient.iloc[0]
     ).round(1)
-    resultat = resultat[COLONNES_PERSONNES + [colonne_fortune]]
+    resultat = resultat[COLONNES_PERSONNES + [colonne_fortune]].rename(
+        columns={"source": "wealth_source"}
+    )
     sortie = DOSSIER / f"milliardaires_{args.pays}_{args.annee}.csv"
     resultat.to_csv(sortie, index=False, encoding="utf-8-sig")
     print(f"{len(resultat)} entrées exportées : {sortie}")

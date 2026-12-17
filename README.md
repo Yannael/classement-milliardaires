@@ -67,7 +67,7 @@ manquant provoque également une erreur ; aucune valeur d'une autre année n'est
 | `country` | Code pays attribué par Gapminder |
 | `industry` | Secteur d'activité |
 | `company` | Entreprise |
-| `source` | Origine de la fortune, et non fournisseur Forbes/Hurun |
+| `wealth_source` | Origine de la fortune (champ `source` de Gapminder), et non fournisseur Forbes/Hurun |
 | `title` | Fonction ou titre renseigné |
 | `fortune_milliards_usd_<annee>` | Fortune estimée en milliards USD courants de l'année choisie |
 

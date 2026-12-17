@@ -1,4 +1,4 @@
-﻿person,first_name,last_name,gender,birth_year,country,industry,company,source,title,fortune_milliards_usd_2025
+﻿person,first_name,last_name,gender,birth_year,country,industry,company,wealth_source,title,fortune_milliards_usd_2025
 eric_wittouck,Eric,Wittouck,Male,1947,bel,Finance & Investments,Artel,Investments,,9.0
 fernand_huts,Fernand,Huts,Male,1950,bel,Logistics,KN holding,"Logistics, transportation",,4.7
 nicolas_dieteren,Nicolas,D'Ieteren,Male,1975,bel,Automotive,D'Ieteren,"Auto parts, distribution",,4.3

@@ -1,4 +1,4 @@
-﻿person,first_name,last_name,gender,birth_year,country,industry,company,source,title,fortune_milliards_usd_2025
+﻿person,first_name,last_name,gender,birth_year,country,industry,company,wealth_source,title,fortune_milliards_usd_2025
 bernard_arnault,Bernard,Arnault,Male,1949,fra,Fashion & Retail,LVMH,LVMH,"Chairman and CEO, LVMH Louis Vuitton Moet Hennessy",178.0
 francoise_bettencourt_meyers,Francoise,Bettencourt Meyers,Female,1953,fra,Fashion & Retail,L'Oreal,L'Oréal,,81.6
 gerard_wertheimer,Gerard,Wertheimer,Male,1951,fra,Fashion & Retail,Chanel,Chanel,,36.0
